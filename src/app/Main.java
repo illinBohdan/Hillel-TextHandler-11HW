@@ -4,7 +4,7 @@ import java.nio.file.Paths;
 
 public class Main {
 
-    private static final String BASE_PATH = "files/";
+    private static final String BASE_PATH = "files//";
 
     public static void main(String[] args) {
         FileHandler handler = new FileHandler();
